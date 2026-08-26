@@ -1,0 +1,40 @@
+{
+  "name": "sit-reminder",
+  "productName": "久坐提醒",
+  "version": "1.0.0",
+  "description": "定时提醒您站起来活动身体",
+  "main": "main.js",
+  "author": "SitReminder",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "dist:dir": "electron-builder --win dir"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.sitreminder.app",
+    "productName": "久坐提醒",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "icon.ico"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "icon.ico"
+    },
+    "portable": {
+      "artifactName": "久坐提醒_免安装版.exe"
+    }
+  }
+}

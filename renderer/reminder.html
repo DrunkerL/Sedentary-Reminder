@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline';">
+  <title>该起来活动啦</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="toast-body">
+  <div class="capsule" id="capsule">
+    <div class="capsule-icon">🚶</div>
+    <div class="capsule-main">
+      <div class="capsule-title">该起来活动一下啦</div>
+      <div class="capsule-sub">久坐伤身 · 起来走动走动</div>
+    </div>
+    <div class="capsule-timer">
+      <div class="capsule-count" id="countdown">05:00</div>
+      <div class="capsule-count-label">后自动关闭</div>
+    </div>
+    <div class="capsule-actions">
+      <button id="gotUpBtn" class="cap-btn primary">我起来啦</button>
+      <button id="snoozeBtn" class="cap-btn">再等5分钟</button>
+    </div>
+  </div>
+  <script src="reminder.js"></script>
+</body>
+</html>

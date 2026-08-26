@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline';">
+  <title>久坐提醒 - 设置</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">⏰</div>
+      <div>
+        <h1>久坐提醒</h1>
+        <p class="sub">定时提醒您站起来活动身体</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>提醒设置</h2>
+        <label class="row">
+          <span>提醒间隔</span>
+          <span class="input-group">
+            <input type="number" id="interval" min="5" max="480" step="5">
+            <span class="unit">分钟</span>
+          </span>
+        </label>
+        <label class="row">
+          <span>提醒持续时长</span>
+          <span class="input-group">
+            <input type="number" id="remindDuration" min="1" max="30">
+            <span class="unit">分钟</span>
+          </span>
+        </label>
+        <label class="row switch-row">
+          <span>声音提醒</span>
+          <input type="checkbox" id="soundOn" class="switch">
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>状态</h2>
+        <div class="status-box">
+          <div class="stat">
+            <div class="stat-label">下次提醒</div>
+            <div class="stat-value" id="nextTime">--:--</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">提醒开关</div>
+            <div class="stat-value" id="enabledText">开启</div>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button id="pauseBtn" class="btn ghost">暂停提醒</button>
+          <button id="testBtn" class="btn">立即测试提醒</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <label class="row switch-row">
+          <span>开机自动启动</span>
+          <input type="checkbox" id="autoLaunch" class="switch">
+        </label>
+      </section>
+
+      <p class="tip">小贴士：每坐 1 小时起来活动 5 分钟，可有效缓解颈椎和腰椎压力。</p>
+    </main>
+
+    <footer class="footer">
+      <button id="saveBtn" class="btn primary">保存设置</button>
+      <span id="saveTip" class="save-tip"></span>
+    </footer>
+  </div>
+  <script src="settings.js"></script>
+</body>
+</html>
